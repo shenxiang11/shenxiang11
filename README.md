@@ -1,13 +1,13 @@
 ## 每日一图
 
-![Butte at sunset, Face Canyon, Lake Powell, Utah (© Jeff Foott/Minden)](https://cn.bing.com/th?id=OHR.FaceCanyon_EN-US6254374163_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
+![Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
 
 
 ## 珍惜时间
 
-今年已经过去：█████████████████████████████████████████████░░░░░ 91.01%
+今年已经过去：█████████████████████████████████████████████░░░░░ 91.28%
 
-> ⏰ 最后更新于 2026年11月28日 06:30:42
+> ⏰ 最后更新于 2026年11月29日 06:30:35
 
 
 ---
