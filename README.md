@@ -1,13 +1,13 @@
 ## 每日一图
 
-![Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
+![Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)](https://cn.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
 
 
 ## 珍惜时间
 
-今年已经过去：█████████████████████████████████████████████░░░░░ 91.28%
+今年已经过去：█████████████████████████████████████████████░░░░░ 91.56%
 
-> ⏰ 最后更新于 2026年11月29日 06:30:35
+> ⏰ 最后更新于 2026年11月30日 06:30:32
 
 
 ---
