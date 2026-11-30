@@ -1,13 +1,13 @@
 ## 每日一图
 
-![Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)](https://cn.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
+![The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)](https://cn.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
 
 
 ## 珍惜时间
 
-今年已经过去：█████████████████████████████████████████████░░░░░ 91.56%
+今年已经过去：█████████████████████████████████████████████░░░░░ 91.83%
 
-> ⏰ 最后更新于 2026年11月30日 06:30:32
+> ⏰ 最后更新于 2026年12月01日 06:30:38
 
 
 ---
