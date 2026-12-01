@@ -1,13 +1,13 @@
 ## 每日一图
 
-![The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)](https://cn.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
+![Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
 
 
 ## 珍惜时间
 
-今年已经过去：█████████████████████████████████████████████░░░░░ 91.83%
+今年已经过去：██████████████████████████████████████████████░░░░ 92.11%
 
-> ⏰ 最后更新于 2026年12月01日 06:30:38
+> ⏰ 最后更新于 2026年12月02日 06:32:26
 
 
 ---
