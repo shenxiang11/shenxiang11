@@ -1,13 +1,13 @@
 ## 每日一图
 
-![Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
+![The historic city of Valletta, Malta (© RudyBalasko/Getty Images)](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
 
 
 ## 珍惜时间
 
-今年已经过去：██████████████████████████████████████████████░░░░ 92.11%
+今年已经过去：██████████████████████████████████████████████░░░░ 92.38%
 
-> ⏰ 最后更新于 2026年12月02日 06:32:26
+> ⏰ 最后更新于 2026年12月03日 06:32:44
 
 
 ---
