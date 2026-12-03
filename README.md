@@ -1,13 +1,13 @@
 ## 每日一图
 
-![The historic city of Valletta, Malta (© RudyBalasko/Getty Images)](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
+![Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)](https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
 
 
 ## 珍惜时间
 
-今年已经过去：██████████████████████████████████████████████░░░░ 92.38%
+今年已经过去：██████████████████████████████████████████████░░░░ 92.66%
 
-> ⏰ 最后更新于 2026年12月03日 06:32:44
+> ⏰ 最后更新于 2026年12月04日 06:33:10
 
 
 ---
