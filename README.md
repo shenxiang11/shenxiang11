@@ -1,13 +1,13 @@
 ## 每日一图
 
-![Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)](https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
+![Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)](https://cn.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
 
 
 ## 珍惜时间
 
-今年已经过去：██████████████████████████████████████████████░░░░ 92.66%
+今年已经过去：██████████████████████████████████████████████░░░░ 92.93%
 
-> ⏰ 最后更新于 2026年12月04日 06:33:10
+> ⏰ 最后更新于 2026年12月05日 06:30:35
 
 
 ---
