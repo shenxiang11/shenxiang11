@@ -1,13 +1,13 @@
 ## 每日一图
 
-![Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)](https://cn.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
+![Bowman&#39;s Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images)](https://cn.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
 
 
 ## 珍惜时间
 
-今年已经过去：██████████████████████████████████████████████░░░░ 92.93%
+今年已经过去：██████████████████████████████████████████████░░░░ 93.21%
 
-> ⏰ 最后更新于 2026年12月05日 06:30:35
+> ⏰ 最后更新于 2026年12月06日 06:30:35
 
 
 ---
