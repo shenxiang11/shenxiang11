@@ -1,13 +1,13 @@
 ## 每日一图
 
-![Fisherman&#39;s Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)](https://cn.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
+![American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock)](https://cn.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
 
 
 ## 珍惜时间
 
-今年已经过去：██████████████████████████████████████████████░░░░ 93.48%
+今年已经过去：██████████████████████████████████████████████░░░░ 93.76%
 
-> ⏰ 最后更新于 2026年12月07日 06:30:37
+> ⏰ 最后更新于 2026年12月08日 06:30:41
 
 
 ---
