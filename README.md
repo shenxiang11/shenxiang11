@@ -1,13 +1,13 @@
 ## 每日一图
 
-![American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock)](https://cn.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
+![Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)](https://cn.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
 
 
 ## 珍惜时间
 
-今年已经过去：██████████████████████████████████████████████░░░░ 93.76%
+今年已经过去：███████████████████████████████████████████████░░░ 94.03%
 
-> ⏰ 最后更新于 2026年12月08日 06:30:41
+> ⏰ 最后更新于 2026年12月09日 06:30:44
 
 
 ---
