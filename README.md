@@ -1,13 +1,13 @@
 ## 每日一图
 
-![Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)](https://cn.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
+![Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)](https://cn.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
 
 
 ## 珍惜时间
 
-今年已经过去：███████████████████████████████████████████████░░░ 94.03%
+今年已经过去：███████████████████████████████████████████████░░░ 94.31%
 
-> ⏰ 最后更新于 2026年12月09日 06:30:44
+> ⏰ 最后更新于 2026年12月10日 06:30:44
 
 
 ---
