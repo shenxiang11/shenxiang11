@@ -1,13 +1,13 @@
 ## 每日一图
 
-![Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)](https://cn.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
+![Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)](https://cn.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
 
 
 ## 珍惜时间
 
-今年已经过去：███████████████████████████████████████████████░░░ 94.31%
+今年已经过去：███████████████████████████████████████████████░░░ 94.58%
 
-> ⏰ 最后更新于 2026年12月10日 06:30:44
+> ⏰ 最后更新于 2026年12月11日 06:31:05
 
 
 ---
