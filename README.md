@@ -1,13 +1,13 @@
 ## 每日一图
 
-![Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)](https://cn.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
+![Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)](https://cn.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
 
 
 ## 珍惜时间
 
-今年已经过去：███████████████████████████████████████████████░░░ 94.58%
+今年已经过去：███████████████████████████████████████████████░░░ 94.85%
 
-> ⏰ 最后更新于 2026年12月11日 06:31:05
+> ⏰ 最后更新于 2026年12月12日 06:30:42
 
 
 ---
