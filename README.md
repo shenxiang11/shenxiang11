@@ -1,13 +1,13 @@
 ## 每日一图
 
-![Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)](https://cn.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
+![Poinsettia plant (© egiadone/Getty Images)](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
 
 
 ## 珍惜时间
 
-今年已经过去：███████████████████████████████████████████████░░░ 94.85%
+今年已经过去：███████████████████████████████████████████████░░░ 95.13%
 
-> ⏰ 最后更新于 2026年12月12日 06:30:42
+> ⏰ 最后更新于 2026年12月13日 06:30:39
 
 
 ---
