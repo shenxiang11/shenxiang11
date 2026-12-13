@@ -1,13 +1,13 @@
 ## 每日一图
 
-![Poinsettia plant (© egiadone/Getty Images)](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
+![Icelandic horses at sunset (© Jude Limage/Getty Images)](https://cn.bing.com/th?id=OHR.FourGait_EN-US3037551528_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
 
 
 ## 珍惜时间
 
-今年已经过去：███████████████████████████████████████████████░░░ 95.13%
+今年已经过去：███████████████████████████████████████████████░░░ 95.40%
 
-> ⏰ 最后更新于 2026年12月13日 06:30:39
+> ⏰ 最后更新于 2026年12月14日 06:30:41
 
 
 ---
