@@ -1,13 +1,13 @@
 ## 每日一图
 
-![Icelandic horses at sunset (© Jude Limage/Getty Images)](https://cn.bing.com/th?id=OHR.FourGait_EN-US3037551528_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
+![Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)](https://cn.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
 
 
 ## 珍惜时间
 
-今年已经过去：███████████████████████████████████████████████░░░ 95.40%
+今年已经过去：███████████████████████████████████████████████░░░ 95.68%
 
-> ⏰ 最后更新于 2026年12月14日 06:30:41
+> ⏰ 最后更新于 2026年12月15日 06:31:25
 
 
 ---
