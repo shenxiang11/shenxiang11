@@ -1,13 +1,13 @@
 ## 每日一图
 
-![Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)](https://cn.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
+![Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)](https://cn.bing.com/th?id=OHR.BlackForest_EN-US3776423690_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
 
 
 ## 珍惜时间
 
-今年已经过去：███████████████████████████████████████████████░░░ 95.68%
+今年已经过去：███████████████████████████████████████████████░░░ 95.95%
 
-> ⏰ 最后更新于 2026年12月15日 06:31:25
+> ⏰ 最后更新于 2026年12月16日 06:32:00
 
 
 ---
