@@ -1,13 +1,13 @@
 ## 每日一图
 
-![Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)](https://cn.bing.com/th?id=OHR.BlackForest_EN-US3776423690_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
+![Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)](https://cn.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
 
 
 ## 珍惜时间
 
-今年已经过去：███████████████████████████████████████████████░░░ 95.95%
+今年已经过去：████████████████████████████████████████████████░░ 96.23%
 
-> ⏰ 最后更新于 2026年12月16日 06:32:00
+> ⏰ 最后更新于 2026年12月17日 06:30:33
 
 
 ---
