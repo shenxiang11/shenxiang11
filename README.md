@@ -1,13 +1,13 @@
 ## 每日一图
 
-![Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)](https://cn.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
+![First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)](https://cn.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
 
 
 ## 珍惜时间
 
-今年已经过去：████████████████████████████████████████████████░░ 96.23%
+今年已经过去：████████████████████████████████████████████████░░ 96.50%
 
-> ⏰ 最后更新于 2026年12月17日 06:30:33
+> ⏰ 最后更新于 2026年12月18日 06:30:44
 
 
 ---
