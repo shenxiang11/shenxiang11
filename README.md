@@ -1,13 +1,13 @@
 ## 每日一图
 
-![Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)](https://cn.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
+![Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)](https://cn.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
 
 
 ## 珍惜时间
 
-今年已经过去：████████████████████████████████████████████████░░ 96.78%
+今年已经过去：████████████████████████████████████████████████░░ 97.05%
 
-> ⏰ 最后更新于 2026年12月19日 06:30:41
+> ⏰ 最后更新于 2026年12月20日 06:30:53
 
 
 ---
