@@ -1,13 +1,13 @@
 ## 每日一图
 
-![Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)](https://cn.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
+![The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)](https://cn.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
 
 
 ## 珍惜时间
 
-今年已经过去：████████████████████████████████████████████████░░ 97.33%
+今年已经过去：████████████████████████████████████████████████░░ 97.60%
 
-> ⏰ 最后更新于 2026年12月21日 06:31:12
+> ⏰ 最后更新于 2026年12月22日 06:30:51
 
 
 ---
