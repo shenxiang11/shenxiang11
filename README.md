@@ -1,13 +1,13 @@
 ## 每日一图
 
-![Holiday lights on Cape Neddick Light in York, Maine (© DenisTangneyJr/Getty Images)](https://cn.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
+![The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)](https://cn.bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
 
 
 ## 珍惜时间
 
-今年已经过去：████████████████████████████████████████████████░░ 97.88%
+今年已经过去：█████████████████████████████████████████████████░ 98.15%
 
-> ⏰ 最后更新于 2026年12月23日 06:30:57
+> ⏰ 最后更新于 2026年12月24日 06:30:40
 
 
 ---
