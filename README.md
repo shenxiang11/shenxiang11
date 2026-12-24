@@ -1,13 +1,13 @@
 ## 每日一图
 
-![The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)](https://cn.bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
+![Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)](https://cn.bing.com/th?id=OHR.SantaStockings_EN-US6378140542_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
 
 
 ## 珍惜时间
 
-今年已经过去：█████████████████████████████████████████████████░ 98.15%
+今年已经过去：█████████████████████████████████████████████████░ 98.43%
 
-> ⏰ 最后更新于 2026年12月24日 06:30:40
+> ⏰ 最后更新于 2026年12月25日 06:30:38
 
 
 ---
