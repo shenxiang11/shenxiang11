@@ -1,13 +1,13 @@
 ## 每日一图
 
-![Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)](https://cn.bing.com/th?id=OHR.SantaStockings_EN-US6378140542_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
+![Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)](https://cn.bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
 
 
 ## 珍惜时间
 
-今年已经过去：█████████████████████████████████████████████████░ 98.43%
+今年已经过去：█████████████████████████████████████████████████░ 98.70%
 
-> ⏰ 最后更新于 2026年12月25日 06:30:38
+> ⏰ 最后更新于 2026年12月26日 06:30:57
 
 
 ---
