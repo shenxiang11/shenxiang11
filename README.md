@@ -1,13 +1,13 @@
 ## 每日一图
 
-![Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)](https://cn.bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
+![Peak District National Park, Derbyshire, England (© Pete Rowbottom/Getty Images)](https://cn.bing.com/th?id=OHR.DerbyshireSnow_EN-US7703222038_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
 
 
 ## 珍惜时间
 
-今年已经过去：█████████████████████████████████████████████████░ 98.70%
+今年已经过去：█████████████████████████████████████████████████░ 98.98%
 
-> ⏰ 最后更新于 2026年12月26日 06:30:57
+> ⏰ 最后更新于 2026年12月27日 06:30:37
 
 
 ---
