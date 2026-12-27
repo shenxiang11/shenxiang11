@@ -1,13 +1,13 @@
 ## 每日一图
 
-![Peak District National Park, Derbyshire, England (© Pete Rowbottom/Getty Images)](https://cn.bing.com/th?id=OHR.DerbyshireSnow_EN-US7703222038_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
+![Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images)](https://cn.bing.com/th?id=OHR.GreenlandAurora_EN-US2568210084_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
 
 
 ## 珍惜时间
 
-今年已经过去：█████████████████████████████████████████████████░ 98.98%
+今年已经过去：█████████████████████████████████████████████████░ 99.25%
 
-> ⏰ 最后更新于 2026年12月27日 06:30:37
+> ⏰ 最后更新于 2026年12月28日 06:31:04
 
 
 ---
