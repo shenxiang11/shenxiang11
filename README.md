@@ -1,13 +1,13 @@
 ## 每日一图
 
-![Sas Bahu Temple, Gwalior Fort, Madhya Pradesh, India (© ImagesofIndia/Shutterstock)](https://cn.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
+![Chocolate Hills in Bohol, Philippines (© Maciej Rutkowski/Getty Images)](https://cn.bing.com/th?id=OHR.BoholHills_EN-US7945485029_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
 
 
 ## 珍惜时间
 
-今年已经过去：█████████████████████████████████████████████████░ 99.53%
+今年已经过去：█████████████████████████████████████████████████░ 99.80%
 
-> ⏰ 最后更新于 2026年12月29日 06:30:50
+> ⏰ 最后更新于 2026年12月30日 06:30:50
 
 
 ---
