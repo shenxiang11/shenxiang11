@@ -1,13 +1,13 @@
 ## 每日一图
 
-![Chocolate Hills in Bohol, Philippines (© Maciej Rutkowski/Getty Images)](https://cn.bing.com/th?id=OHR.BoholHills_EN-US7945485029_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
+![Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)](https://cn.bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
 
 
 ## 珍惜时间
 
-今年已经过去：█████████████████████████████████████████████████░ 99.80%
+今年已经过去：██████████████████████████████████████████████████ 100.09%
 
-> ⏰ 最后更新于 2026年12月30日 06:30:50
+> ⏰ 最后更新于 2026年12月31日 07:47:14
 
 
 ---
