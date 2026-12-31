@@ -1,13 +1,13 @@
 ## 每日一图
 
-![Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)](https://cn.bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
+![Big Ben at midnight on New Year&#39;s Eve, London, England (© oversnap/Getty Images)](https://cn.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
 
 
 ## 珍惜时间
 
-今年已经过去：██████████████████████████████████████████████████ 100.09%
+今年已经过去：░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 0.07%
 
-> ⏰ 最后更新于 2026年12月31日 07:47:14
+> ⏰ 最后更新于 2027年01月01日 06:30:38
 
 
 ---
