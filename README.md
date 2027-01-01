@@ -1,13 +1,13 @@
 ## 每日一图
 
-![Big Ben at midnight on New Year&#39;s Eve, London, England (© oversnap/Getty Images)](https://cn.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
+![Lions resting in a tree, Serengeti National Park, Tanzania (© Photoservice/Getty Images Plus)](https://cn.bing.com/th?id=OHR.TreeLions_EN-US3182095366_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp)
 
 
 ## 珍惜时间
 
-今年已经过去：░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 0.07%
+今年已经过去：░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 0.35%
 
-> ⏰ 最后更新于 2027年01月01日 06:30:38
+> ⏰ 最后更新于 2027年01月02日 06:30:36
 
 
 ---
